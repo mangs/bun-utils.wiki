@@ -22,7 +22,7 @@ Text formatted so it appears cyan.
 
 #### Defined in
 
-[src/consoleUtils.mts:17](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L17)
+[src/consoleUtils.mts:18](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L18)
 
 ***
 
@@ -46,7 +46,7 @@ Text formatted so it appears dim.
 
 #### Defined in
 
-[src/consoleUtils.mts:26](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L26)
+[src/consoleUtils.mts:27](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L27)
 
 ***
 
@@ -62,7 +62,7 @@ a specific time unit can be enforced. Also, formatting locale can be overridden.
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
-| ...`parameters` | [`number`, [`FormatOptions`](timeUtils.md#formatoptions)] | The same parameters as [getElapsedTimeFormatted](timeUtils.md#getelapsedtimeformatted). |
+| ...`parameters` | [`number`, [`FormatOptions`](../wiki/timeUtils#formatoptions)] | The same parameters as [getElapsedTimeFormatted](../wiki/timeUtils#getelapsedtimeformatted). |
 
 #### Returns
 
@@ -72,7 +72,7 @@ Localized text label showing elapsed time with units.
 
 #### Defined in
 
-[src/consoleUtils.mts:73](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L73)
+[src/consoleUtils.mts:74](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L74)
 
 ***
 
@@ -96,7 +96,7 @@ Text formatted so it appears green.
 
 #### Defined in
 
-[src/consoleUtils.mts:35](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L35)
+[src/consoleUtils.mts:36](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L36)
 
 ***
 
@@ -118,7 +118,7 @@ Print an error message to the console in red.
 
 #### Defined in
 
-[src/consoleUtils.mts:82](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L82)
+[src/consoleUtils.mts:83](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L83)
 
 ***
 
@@ -140,7 +140,7 @@ Print an informational message to the console in cyan.
 
 #### Defined in
 
-[src/consoleUtils.mts:90](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L90)
+[src/consoleUtils.mts:91](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L91)
 
 ***
 
@@ -162,7 +162,7 @@ Print a success message to the console in green.
 
 #### Defined in
 
-[src/consoleUtils.mts:98](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L98)
+[src/consoleUtils.mts:99](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L99)
 
 ***
 
@@ -184,7 +184,7 @@ Print a warning message to the console in yellow.
 
 #### Defined in
 
-[src/consoleUtils.mts:106](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L106)
+[src/consoleUtils.mts:107](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L107)
 
 ***
 
@@ -208,7 +208,7 @@ Text formatted so it appears red.
 
 #### Defined in
 
-[src/consoleUtils.mts:44](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L44)
+[src/consoleUtils.mts:45](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L45)
 
 ***
 
@@ -232,7 +232,7 @@ Text formatted so it appears white.
 
 #### Defined in
 
-[src/consoleUtils.mts:53](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L53)
+[src/consoleUtils.mts:54](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L54)
 
 ***
 
@@ -256,4 +256,4 @@ Text formatted so it appears yellow.
 
 #### Defined in
 
-[src/consoleUtils.mts:62](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/consoleUtils.mts#L62)
+[src/consoleUtils.mts:63](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/consoleUtils.mts#L63)

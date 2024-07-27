@@ -20,7 +20,7 @@
 | `loader?` | `object` | - | - | `BuildConfig.loader` | node\_modules/bun-types/bun.d.ts:1574 |
 | `minify?` | `boolean` \| `object` | - | - | `BuildConfig.minify` | node\_modules/bun-types/bun.d.ts:1584 |
 | `naming?` | `string` \| `object` | - | - | `BuildConfig.naming` | node\_modules/bun-types/bun.d.ts:1559 |
-| `outdir` | `string` | Output directory. | `BuildConfig.outdir` | - | [src/buildUtils.mts:30](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/buildUtils.mts#L30) |
+| `outdir` | `string` | Output directory. | `BuildConfig.outdir` | - | [src/buildUtils.mts:30](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/buildUtils.mts#L30) |
 | `plugins?` | `BunPlugin`[] | - | - | `BuildConfig.plugins` | node\_modules/bun-types/bun.d.ts:1568 |
 | `publicPath?` | `string` | - | - | `BuildConfig.publicPath` | node\_modules/bun-types/bun.d.ts:1571 |
 | `root?` | `string` | - | - | `BuildConfig.root` | node\_modules/bun-types/bun.d.ts:1566 |
@@ -52,7 +52,7 @@ Build code using `Bun.build()` and a provided build configuration object.
 
 | Parameter | Type | Default value | Description |
 | ------ | ------ | ------ | ------ |
-| `buildConfiguration` | [`BuildConfiguration`](buildUtils.md#buildconfiguration) | `undefined` | Configuration object used to build the code. |
+| `buildConfiguration` | [`BuildConfiguration`](../wiki/buildUtils#buildconfiguration) | `undefined` | Configuration object used to build the code. |
 | `muteMetadata` | `boolean` | `false` | Boolean determining whether or not to print build metadata to the console. |
 
 #### Returns
@@ -77,7 +77,7 @@ process.exitCode = await buildAndShowMetadata(buildConfiguration);
 
 #### Defined in
 
-[src/buildUtils.mts:52](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/buildUtils.mts#L52)
+[src/buildUtils.mts:52](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/buildUtils.mts#L52)
 
 ***
 
@@ -91,7 +91,7 @@ Format and print to the command line the provided build metadata.
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
-| `buildOutput` | [`BuildOutput`](buildUtils.md#buildoutput) | The return value of [`Bun.build()`](https://bun.sh/docs/bundler). |
+| `buildOutput` | [`BuildOutput`](../wiki/buildUtils#buildoutput) | The return value of [`Bun.build()`](https://bun.sh/docs/bundler). |
 | `buildOutputDirectory` | `string` | The output directory when building. |
 
 #### Returns
@@ -100,4 +100,4 @@ Format and print to the command line the provided build metadata.
 
 #### Defined in
 
-[src/buildUtils.mts:81](https://github.com/mangs/bun-utils/blob/dfc2fad6e7e12933e8d109b2fd89e81b4c197a54/src/buildUtils.mts#L81)
+[src/buildUtils.mts:81](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/buildUtils.mts#L81)
