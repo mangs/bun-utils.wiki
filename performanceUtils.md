@@ -36,7 +36,7 @@ const [computationResult, cpuUsagePercent] = await measureCpuUsage(() => expensi
 
 #### Defined in
 
-[src/performanceUtils.mts:23](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/performanceUtils.mts#L23)
+[src/performanceUtils.mts:23](https://github.com/mangs/bun-utils/blob/c215a2fdd6b6f390e065f70c8c2666359d6bab30/src/performanceUtils.mts#L23)
 
 ***
 
@@ -71,4 +71,4 @@ A tuple containing the return value of the passed-in function, the execution dur
 
 #### Defined in
 
-[src/performanceUtils.mts:51](https://github.com/mangs/bun-utils/blob/9d7cb4ae296f9e2b247aa73754912eb5928589b0/src/performanceUtils.mts#L51)
+[src/performanceUtils.mts:51](https://github.com/mangs/bun-utils/blob/c215a2fdd6b6f390e065f70c8c2666359d6bab30/src/performanceUtils.mts#L51)
