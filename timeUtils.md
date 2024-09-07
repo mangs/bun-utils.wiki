@@ -8,9 +8,9 @@
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `localeOverride?` | `string` | Override of the locale used to format and localize the time value. | [src/timeUtils.mts:19](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L19) |
-| `unitsMinimum?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Smallest time unit that can be displayed. | [src/timeUtils.mts:23](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L23) |
-| `unitsOverride?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Override of time units to display; supersedes `unitsMinimum`. | [src/timeUtils.mts:27](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L27) |
+| `localeOverride?` | `string` | Override of the locale used to format and localize the time value. | [src/timeUtils.mts:19](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L19) |
+| `unitsMinimum?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Smallest time unit that can be displayed. | [src/timeUtils.mts:23](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L23) |
+| `unitsOverride?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Override of time units to display; supersedes `unitsMinimum`. | [src/timeUtils.mts:27](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L27) |
 
 ***
 
@@ -20,9 +20,9 @@
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| `description?` | `string` | [src/timeUtils.mts:31](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L31) |
-| `duration?` | `string` | [src/timeUtils.mts:32](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L32) |
-| `name` | `string` | [src/timeUtils.mts:30](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L30) |
+| `description?` | `string` | [src/timeUtils.mts:31](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L31) |
+| `duration?` | `string` | [src/timeUtils.mts:32](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L32) |
+| `name` | `string` | [src/timeUtils.mts:30](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L30) |
 
 ## Functions
 
@@ -58,7 +58,7 @@ request.headers.append(...buildServerTimingHeader('metric', startTime, 'It measu
 
 #### Defined in
 
-[src/timeUtils.mts:51](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L51)
+[src/timeUtils.mts:51](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L51)
 
 ***
 
@@ -84,7 +84,7 @@ Localized string showing elapsed time with units.
 
 #### Defined in
 
-[src/timeUtils.mts:66](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L66)
+[src/timeUtils.mts:66](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L66)
 
 ***
 
@@ -114,7 +114,7 @@ A tuple containing the return value of the passed-in function and the elapsed ex
 
 #### Defined in
 
-[src/timeUtils.mts:106](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L106)
+[src/timeUtils.mts:106](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L106)
 
 ***
 
@@ -160,7 +160,7 @@ const [cmsContent, cmsLoadDuration] = await measureServerTiming('cmsLoad', reque
 
 #### Defined in
 
-[src/timeUtils.mts:131](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L131)
+[src/timeUtils.mts:131](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L131)
 
 ***
 
@@ -193,7 +193,7 @@ console.log(metrics); // Logs: [{ name: "metricName", description: undefined, du
 
 #### Defined in
 
-[src/timeUtils.mts:156](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L156)
+[src/timeUtils.mts:156](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L156)
 
 ***
 
@@ -217,4 +217,4 @@ Asynchronous sleep function using promises.
 
 #### Defined in
 
-[src/timeUtils.mts:172](https://github.com/mangs/bun-utils/blob/b1e8f88d53b6665f3c985aa5a2685e282994c430/src/timeUtils.mts#L172)
+[src/timeUtils.mts:172](https://github.com/mangs/bun-utils/blob/a94f5f7d68476dc2ffcb0ec00aa9d47bd492bf97/src/timeUtils.mts#L172)
