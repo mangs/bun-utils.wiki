@@ -12,24 +12,28 @@
 
 | Property | Type | Description | Overrides | Inherited from | Defined in |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| `conditions?` | `string` \| `string`[] | package.json `exports` conditions used when resolving imports Equivalent to `--conditions` in `bun build` or `bun run`. https://nodejs.org/api/packages.html#exports | - | `BuildConfig.conditions` | node\_modules/bun-types/bun.d.ts:1584 |
-| `define?` | `Record`\<`string`, `string`\> | - | - | `BuildConfig.define` | node\_modules/bun-types/bun.d.ts:1573 |
-| `emitDCEAnnotations?` | `boolean` | Force emitting @__PURE__ annotations even if minify.whitespace is true. | - | `BuildConfig.emitDCEAnnotations` | node\_modules/bun-types/bun.d.ts:1601 |
-| `entrypoints` | `string`[] | - | - | `BuildConfig.entrypoints` | node\_modules/bun-types/bun.d.ts:1555 |
-| `external?` | `string`[] | - | - | `BuildConfig.external` | node\_modules/bun-types/bun.d.ts:1570 |
-| `format?` | `"esm"` | - | - | `BuildConfig.format` | node\_modules/bun-types/bun.d.ts:1558 |
-| `ignoreDCEAnnotations?` | `boolean` | Ignore dead code elimination/tree-shaking annotations such as @__PURE__ and package.json "sideEffects" fields. This should only be used as a temporary workaround for incorrect annotations in libraries. | - | `BuildConfig.ignoreDCEAnnotations` | node\_modules/bun-types/bun.d.ts:1597 |
-| `loader?` | `object` | - | - | `BuildConfig.loader` | node\_modules/bun-types/bun.d.ts:1575 |
-| `minify?` | `boolean` \| `object` | - | - | `BuildConfig.minify` | node\_modules/bun-types/bun.d.ts:1585 |
-| `naming?` | `string` \| `object` | - | - | `BuildConfig.naming` | node\_modules/bun-types/bun.d.ts:1559 |
-| `outdir` | `string` | Output directory. | `BuildConfig.outdir` | - | [src/buildUtils.mts:30](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/buildUtils.mts#L30) |
-| `packages?` | `"bundle"` \| `"external"` | - | - | `BuildConfig.packages` | node\_modules/bun-types/bun.d.ts:1571 |
-| `plugins?` | `BunPlugin`[] | - | - | `BuildConfig.plugins` | node\_modules/bun-types/bun.d.ts:1568 |
-| `publicPath?` | `string` | - | - | `BuildConfig.publicPath` | node\_modules/bun-types/bun.d.ts:1572 |
-| `root?` | `string` | - | - | `BuildConfig.root` | node\_modules/bun-types/bun.d.ts:1566 |
-| `sourcemap?` | `"external"` \| `"none"` \| `"linked"` \| `"inline"` | - | - | `BuildConfig.sourcemap` | node\_modules/bun-types/bun.d.ts:1576 |
-| `splitting?` | `boolean` | - | - | `BuildConfig.splitting` | node\_modules/bun-types/bun.d.ts:1567 |
-| `target?` | `Target` | - | - | `BuildConfig.target` | node\_modules/bun-types/bun.d.ts:1557 |
+| `banner?` | `string` | Add a banner to the bundled code such as "use client"; | - | `BuildConfig.banner` | node\_modules/bun-types/bun.d.ts:1653 |
+| `bytecode?` | `boolean` | Generate bytecode for the output. This can dramatically improve cold start times, but will make the final output larger and slightly increase memory usage. Bytecode is currently only supported for CommonJS (`format: "cjs"`). Must be `target: "bun"` **Default** `false` | - | `BuildConfig.bytecode` | node\_modules/bun-types/bun.d.ts:1649 |
+| `conditions?` | `string` \| `string`[] | package.json `exports` conditions used when resolving imports Equivalent to `--conditions` in `bun build` or `bun run`. https://nodejs.org/api/packages.html#exports | - | `BuildConfig.conditions` | node\_modules/bun-types/bun.d.ts:1606 |
+| `define?` | `Record`\<`string`, `string`\> | - | - | `BuildConfig.define` | node\_modules/bun-types/bun.d.ts:1595 |
+| `emitDCEAnnotations?` | `boolean` | Force emitting @__PURE__ annotations even if minify.whitespace is true. | - | `BuildConfig.emitDCEAnnotations` | node\_modules/bun-types/bun.d.ts:1623 |
+| `entrypoints` | `string`[] | - | - | `BuildConfig.entrypoints` | node\_modules/bun-types/bun.d.ts:1553 |
+| `experimentalCss?` | `boolean` | **Experimental** Enable CSS support. | - | `BuildConfig.experimentalCss` | node\_modules/bun-types/bun.d.ts:1666 |
+| `external?` | `string`[] | - | - | `BuildConfig.external` | node\_modules/bun-types/bun.d.ts:1592 |
+| `footer?` | `string` | Add a footer to the bundled code such as a comment block like `// made with bun!` | - | `BuildConfig.footer` | node\_modules/bun-types/bun.d.ts:1659 |
+| `format?` | `"esm"` \| `"cjs"` \| `"iife"` | Output module format. Top-level await is only supported for `"esm"`. Can be: - `"esm"` - `"cjs"` (**experimental**) - `"iife"` (**experimental**) **Default** `"esm"` | - | `BuildConfig.format` | node\_modules/bun-types/bun.d.ts:1566 |
+| `ignoreDCEAnnotations?` | `boolean` | Ignore dead code elimination/tree-shaking annotations such as @__PURE__ and package.json "sideEffects" fields. This should only be used as a temporary workaround for incorrect annotations in libraries. | - | `BuildConfig.ignoreDCEAnnotations` | node\_modules/bun-types/bun.d.ts:1619 |
+| `loader?` | `object` | - | - | `BuildConfig.loader` | node\_modules/bun-types/bun.d.ts:1597 |
+| `minify?` | `boolean` \| `object` | - | - | `BuildConfig.minify` | node\_modules/bun-types/bun.d.ts:1607 |
+| `naming?` | `string` \| `object` | - | - | `BuildConfig.naming` | node\_modules/bun-types/bun.d.ts:1581 |
+| `outdir` | `string` | Output directory. | `BuildConfig.outdir` | - | [src/buildUtils.mts:30](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/buildUtils.mts#L30) |
+| `packages?` | `"bundle"` \| `"external"` | - | - | `BuildConfig.packages` | node\_modules/bun-types/bun.d.ts:1593 |
+| `plugins?` | `BunPlugin`[] | - | - | `BuildConfig.plugins` | node\_modules/bun-types/bun.d.ts:1590 |
+| `publicPath?` | `string` | - | - | `BuildConfig.publicPath` | node\_modules/bun-types/bun.d.ts:1594 |
+| `root?` | `string` | - | - | `BuildConfig.root` | node\_modules/bun-types/bun.d.ts:1588 |
+| `sourcemap?` | `"external"` \| `"none"` \| `"linked"` \| `"inline"` | - | - | `BuildConfig.sourcemap` | node\_modules/bun-types/bun.d.ts:1598 |
+| `splitting?` | `boolean` | - | - | `BuildConfig.splitting` | node\_modules/bun-types/bun.d.ts:1589 |
+| `target?` | `Target` | - | - | `BuildConfig.target` | node\_modules/bun-types/bun.d.ts:1555 |
 
 ***
 
@@ -39,9 +43,9 @@
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| `logs` | (`BuildMessage` \| `ResolveMessage`)[] | node\_modules/bun-types/bun.d.ts:1849 |
-| `outputs` | `BuildArtifact`[] | node\_modules/bun-types/bun.d.ts:1847 |
-| `success` | `boolean` | node\_modules/bun-types/bun.d.ts:1848 |
+| `logs` | (`BuildMessage` \| `ResolveMessage`)[] | node\_modules/bun-types/bun.d.ts:1900 |
+| `outputs` | `BuildArtifact`[] | node\_modules/bun-types/bun.d.ts:1898 |
+| `success` | `boolean` | node\_modules/bun-types/bun.d.ts:1899 |
 
 ## Functions
 
@@ -80,7 +84,7 @@ process.exitCode = await buildAndShowMetadata(buildConfiguration);
 
 #### Defined in
 
-[src/buildUtils.mts:52](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/buildUtils.mts#L52)
+[src/buildUtils.mts:52](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/buildUtils.mts#L52)
 
 ***
 
@@ -103,4 +107,4 @@ Format and print to the command line the provided build metadata.
 
 #### Defined in
 
-[src/buildUtils.mts:81](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/buildUtils.mts#L81)
+[src/buildUtils.mts:81](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/buildUtils.mts#L81)

@@ -20,17 +20,17 @@
 | `keepalive?` | `boolean` | A boolean to set request's keepalive. | `FetchRequestInit.keepalive` | node\_modules/typescript/lib/lib.dom.d.ts:1704 |
 | `method?` | `string` | A string to set request's method. | `FetchRequestInit.method` | node\_modules/typescript/lib/lib.dom.d.ts:1706 |
 | `mode?` | `RequestMode` | A string to indicate whether the request will use CORS, or will be restricted to same-origin URLs. Sets request's mode. | `FetchRequestInit.mode` | node\_modules/typescript/lib/lib.dom.d.ts:1708 |
-| `onBypassRetry?` | (`statusCode`: `number`) => `boolean` | Function allowing arbitrary status codes to bypass the retry process. **Example** `fetchWithRetry(url, { onBypassRetry: (statusCode) => statusCode === 404 });` | - | [src/networkUtils.mts:34](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L34) |
-| `onChangeRetryDelay?` | (`delay`: `number`) => `number` | Function describing how `retryDelay` changes with each retry iteration. | - | [src/networkUtils.mts:40](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L40) |
+| `onBypassRetry?` | (`statusCode`: `number`) => `boolean` | Function allowing arbitrary status codes to bypass the retry process. **Example** `fetchWithRetry(url, { onBypassRetry: (statusCode) => statusCode === 404 });` | - | [src/networkUtils.mts:34](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L34) |
+| `onChangeRetryDelay?` | (`delay`: `number`) => `number` | Function describing how `retryDelay` changes with each retry iteration. | - | [src/networkUtils.mts:40](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L40) |
 | `priority?` | `RequestPriority` | - | `FetchRequestInit.priority` | node\_modules/typescript/lib/lib.dom.d.ts:1709 |
 | `proxy?` | `string` | Override http_proxy or HTTPS_PROXY This is a custom property that is not part of the Fetch API specification. | `FetchRequestInit.proxy` | node\_modules/bun-types/globals.d.ts:894 |
 | `redirect?` | `RequestRedirect` | A string indicating whether request follows redirects, results in an error upon encountering a redirect, or returns the redirect (in an opaque fashion). Sets request's redirect. | `FetchRequestInit.redirect` | node\_modules/typescript/lib/lib.dom.d.ts:1711 |
 | `referrer?` | `string` | A string whose value is a same-origin URL, "about:client", or the empty string, to set request's referrer. | `FetchRequestInit.referrer` | node\_modules/typescript/lib/lib.dom.d.ts:1713 |
 | `referrerPolicy?` | `ReferrerPolicy` | A referrer policy to set request's referrerPolicy. | `FetchRequestInit.referrerPolicy` | node\_modules/typescript/lib/lib.dom.d.ts:1715 |
-| `retries?` | `number` | Maximum number of retries before an error is thrown. | - | [src/networkUtils.mts:44](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L44) |
-| `retryDelay?` | `number` | Delay between retries; `onChangeRetryDelay` affects how it changes between retry iterations. | - | [src/networkUtils.mts:48](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L48) |
+| `retries?` | `number` | Maximum number of retries before an error is thrown. | - | [src/networkUtils.mts:44](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L44) |
+| `retryDelay?` | `number` | Delay between retries; `onChangeRetryDelay` affects how it changes between retry iterations. | - | [src/networkUtils.mts:48](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L48) |
 | `signal?` | `null` \| `AbortSignal` | An AbortSignal to set request's signal. | `FetchRequestInit.signal` | node\_modules/typescript/lib/lib.dom.d.ts:1717 |
-| `timeout?` | `number` | Time until the `fetch` request times out; can alternatively be overridden by passing an `AbortSignal` value to the `options.signal` parameter member. | - | [src/networkUtils.mts:52](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L52) |
+| `timeout?` | `number` | Time until the `fetch` request times out; can alternatively be overridden by passing an `AbortSignal` value to the `options.signal` parameter member. | - | [src/networkUtils.mts:52](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L52) |
 | `tls?` | `object` | Override the default TLS options | `FetchRequestInit.tls` | node\_modules/bun-types/globals.d.ts:899 |
 | `tls.checkServerIdentity?` | `any` | - | - | node\_modules/bun-types/globals.d.ts:901 |
 | `tls.rejectUnauthorized?` | `boolean` | - | - | node\_modules/bun-types/globals.d.ts:900 |
@@ -45,13 +45,13 @@
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `certificateAuthorityPath?` | `string` \| `string`[] | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.ca` option but only the path. | [src/networkUtils.mts:59](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L59) |
-| `certificatePath` | `string` \| `string`[] | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.cert` option but only the path. | [src/networkUtils.mts:63](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L63) |
-| `diffieHellmanParametersPath?` | `string` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.dhParamsFile` option. | [src/networkUtils.mts:67](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L67) |
-| `lowMemoryMode?` | `boolean` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.lowMemoryMode` option. | [src/networkUtils.mts:71](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L71) |
-| `passphrase?` | `string` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.passphrase` option. | [src/networkUtils.mts:75](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L75) |
-| `privateKeyPath` | `string` \| `string`[] | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.key` option but only the path. | [src/networkUtils.mts:79](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L79) |
-| `serverName?` | `string` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.serverName` option. | [src/networkUtils.mts:83](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L83) |
+| `certificateAuthorityPath?` | `string` \| `string`[] | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.ca` option but only the path. | [src/networkUtils.mts:59](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L59) |
+| `certificatePath` | `string` \| `string`[] | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.cert` option but only the path. | [src/networkUtils.mts:63](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L63) |
+| `diffieHellmanParametersPath?` | `string` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.dhParamsFile` option. | [src/networkUtils.mts:67](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L67) |
+| `lowMemoryMode?` | `boolean` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.lowMemoryMode` option. | [src/networkUtils.mts:71](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L71) |
+| `passphrase?` | `string` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.passphrase` option. | [src/networkUtils.mts:75](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L75) |
+| `privateKeyPath` | `string` \| `string`[] | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.key` option but only the path. | [src/networkUtils.mts:79](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L79) |
+| `serverName?` | `string` | Maps to [`Bun.serve()`](https://bun.sh/docs/api/http#tls)'s `tls.serverName` option. | [src/networkUtils.mts:83](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L83) |
 
 ***
 
@@ -65,11 +65,11 @@
 
 | Property | Type | Description | Inherited from | Defined in |
 | ------ | ------ | ------ | ------ | ------ |
-| `error?` | (`this`: `Server`, `request`: `ErrorLike`) => `undefined` \| `Response` \| `Promise`\<`Response`\> \| `Promise`\<`undefined`\> | - | `Pick.error` | node\_modules/bun-types/bun.d.ts:2368 |
-| `hostname?` | `string` | What hostname should the server listen on? **Default** `"0.0.0.0" // listen on all interfaces` **Examples** `"127.0.0.1" // Only listen locally` `"remix.run" // Only listen on remix.run`` note: hostname should not include a {@link port} | `Pick.hostname` | node\_modules/bun-types/bun.d.ts:2443 |
-| `httpsOptions?` | [`HttpsOptions`](../wiki/networkUtils#httpsoptions) | Options for customizing HTTPS functionality. | - | [src/networkUtils.mts:90](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L90) |
-| `onLogRequestBody?` | (`request`: `Request`, `response`: `Response`) => `boolean` | Choose whether incoming request body contents should be logged | - | [src/networkUtils.mts:94](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L94) |
-| `port?` | `string` \| `number` | What port should the server listen on? **Default** `process.env.PORT || "3000"` | `Pick.port` | node\_modules/bun-types/bun.d.ts:2414 |
+| `error?` | (`this`: `Server`, `error`: `ErrorLike`) => `undefined` \| `Response` \| `Promise`\<`Response`\> \| `Promise`\<`undefined`\> | - | `Pick.error` | node\_modules/bun-types/bun.d.ts:2419 |
+| `hostname?` | `string` | What hostname should the server listen on? **Default** `"0.0.0.0" // listen on all interfaces` **Examples** `"127.0.0.1" // Only listen locally` `"remix.run" // Only listen on remix.run`` note: hostname should not include a {@link port} | `Pick.hostname` | node\_modules/bun-types/bun.d.ts:2494 |
+| `httpsOptions?` | [`HttpsOptions`](../wiki/networkUtils#httpsoptions) | Options for customizing HTTPS functionality. | - | [src/networkUtils.mts:90](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L90) |
+| `onLogRequestBody?` | (`request`: `Request`, `response`: `Response`) => `boolean` | Choose whether incoming request body contents should be logged | - | [src/networkUtils.mts:94](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L94) |
+| `port?` | `string` \| `number` | What port should the server listen on? **Default** `process.env.PORT || "3000"` | `Pick.port` | node\_modules/bun-types/bun.d.ts:2465 |
 
 ## Functions
 
@@ -98,7 +98,7 @@ Data returned by `fetch`.
 
 #### Defined in
 
-[src/networkUtils.mts:108](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L108)
+[src/networkUtils.mts:108](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L108)
 
 ***
 
@@ -127,4 +127,4 @@ functionality.
 
 #### Defined in
 
-[src/networkUtils.mts:198](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/networkUtils.mts#L198)
+[src/networkUtils.mts:198](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/networkUtils.mts#L198)

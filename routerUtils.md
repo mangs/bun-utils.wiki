@@ -45,7 +45,7 @@ Constructor that creates an empty array for route definitions.
 
 ###### Defined in
 
-[src/routerUtils.mts:70](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L70)
+[src/routerUtils.mts:70](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L70)
 
 #### Methods
 
@@ -76,7 +76,7 @@ router.all('/**', () => new Response('', { headers: { allow: 'GET' }, status: 40
 
 ###### Defined in
 
-[src/routerUtils.mts:114](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L114)
+[src/routerUtils.mts:114](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L114)
 
 ##### delete()
 
@@ -105,7 +105,7 @@ router.delete('/item', { deleteItemRoute: () => import('./routes/deleteItemRoute
 
 ###### Defined in
 
-[src/routerUtils.mts:128](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L128)
+[src/routerUtils.mts:128](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L128)
 
 ##### get()
 
@@ -134,7 +134,7 @@ router.get('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 ###### Defined in
 
-[src/routerUtils.mts:142](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L142)
+[src/routerUtils.mts:142](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L142)
 
 ##### getOrHead()
 
@@ -163,7 +163,7 @@ router.getOrHead('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 ###### Defined in
 
-[src/routerUtils.mts:156](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L156)
+[src/routerUtils.mts:156](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L156)
 
 ##### handleRequest()
 
@@ -185,7 +185,7 @@ A `Response` object to build the response sent to the requester.
 
 ###### Defined in
 
-[src/routerUtils.mts:165](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L165)
+[src/routerUtils.mts:165](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L165)
 
 ##### head()
 
@@ -214,7 +214,7 @@ router.head('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 ###### Defined in
 
-[src/routerUtils.mts:215](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L215)
+[src/routerUtils.mts:215](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L215)
 
 ##### options()
 
@@ -243,7 +243,7 @@ router.options('/item', { deleteItemRoute: () => import('./routes/deleteItemRout
 
 ###### Defined in
 
-[src/routerUtils.mts:229](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L229)
+[src/routerUtils.mts:229](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L229)
 
 ##### patch()
 
@@ -272,7 +272,7 @@ router.patch('/item', { patchItemRoute: () => import('./routes/patchItemRoute.mt
 
 ###### Defined in
 
-[src/routerUtils.mts:243](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L243)
+[src/routerUtils.mts:243](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L243)
 
 ##### post()
 
@@ -301,7 +301,7 @@ router.post('/item', { postItemRoute: () => import('./routes/postItemRoute.mts')
 
 ###### Defined in
 
-[src/routerUtils.mts:257](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L257)
+[src/routerUtils.mts:257](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L257)
 
 ##### put()
 
@@ -330,7 +330,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 ###### Defined in
 
-[src/routerUtils.mts:271](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L271)
+[src/routerUtils.mts:271](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L271)
 
 ## Type Aliases
 
@@ -340,7 +340,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L12)
+[src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L12)
 
 ***
 
@@ -350,7 +350,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L16)
+[src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L16)
 
 ***
 
@@ -360,7 +360,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:15](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L15)
+[src/routerUtils.mts:15](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L15)
 
 ***
 
@@ -380,7 +380,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L13)
+[src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L13)
 
 ***
 
@@ -390,7 +390,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:14](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L14)
+[src/routerUtils.mts:14](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L14)
 
 ***
 
@@ -400,7 +400,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:17](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L17)
+[src/routerUtils.mts:17](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L17)
 
 ## Variables
 
@@ -410,4 +410,4 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 #### Defined in
 
-[src/routerUtils.mts:20](https://github.com/mangs/bun-utils/blob/6d26b730ffd76fd91353a44fc7529adc5b5298a2/src/routerUtils.mts#L20)
+[src/routerUtils.mts:20](https://github.com/mangs/bun-utils/blob/c1bce420fae0313c6ce53566e9aee75a0e48b2ae/src/routerUtils.mts#L20)
