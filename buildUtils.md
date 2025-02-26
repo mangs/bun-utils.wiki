@@ -4,7 +4,7 @@
 
 ### BuildConfiguration
 
-Defined in: [src/buildUtils.mts:26](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/buildUtils.mts#L26)
+Defined in: [src/buildUtils.mts:22](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/buildUtils.mts#L22)
 
 #### Extends
 
@@ -29,7 +29,7 @@ Defined in: [src/buildUtils.mts:26](https://github.com/mangs/bun-utils/blob/4ba7
 | <a id="loader"></a> `loader?` | `object` | - | - | `BuildConfig.loader` | node\_modules/bun-types/bun.d.ts:1597 |
 | <a id="minify"></a> `minify?` | `boolean` \| \{ `identifiers`: `boolean`; `syntax`: `boolean`; `whitespace`: `boolean`; \} | - | - | `BuildConfig.minify` | node\_modules/bun-types/bun.d.ts:1607 |
 | <a id="naming"></a> `naming?` | `string` \| \{ `asset`: `string`; `chunk`: `string`; `entry`: `string`; \} | - | - | `BuildConfig.naming` | node\_modules/bun-types/bun.d.ts:1581 |
-| <a id="outdir"></a> `outdir` | `string` | Output directory. | `BuildConfig.outdir` | - | [src/buildUtils.mts:30](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/buildUtils.mts#L30) |
+| <a id="outdir"></a> `outdir` | `string` | Output directory. | `BuildConfig.outdir` | - | [src/buildUtils.mts:26](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/buildUtils.mts#L26) |
 | <a id="packages"></a> `packages?` | `"bundle"` \| `"external"` | - | - | `BuildConfig.packages` | node\_modules/bun-types/bun.d.ts:1593 |
 | <a id="plugins"></a> `plugins?` | `BunPlugin`[] | - | - | `BuildConfig.plugins` | node\_modules/bun-types/bun.d.ts:1590 |
 | <a id="publicpath"></a> `publicPath?` | `string` | - | - | `BuildConfig.publicPath` | node\_modules/bun-types/bun.d.ts:1594 |
@@ -58,7 +58,7 @@ Defined in: node\_modules/bun-types/bun.d.ts:1902
 
 > **buildAndShowMetadata**(`buildConfiguration`, `muteMetadata`): `Promise`\<`0` \| `1`\>
 
-Defined in: [src/buildUtils.mts:52](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/buildUtils.mts#L52)
+Defined in: [src/buildUtils.mts:48](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/buildUtils.mts#L48)
 
 Build code using `Bun.build()` and a provided build configuration object.
 
@@ -95,7 +95,7 @@ process.exitCode = await buildAndShowMetadata(buildConfiguration);
 
 > **printBuildMetadata**(`buildOutput`, `buildOutputDirectory`): `void`
 
-Defined in: [src/buildUtils.mts:81](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/buildUtils.mts#L81)
+Defined in: [src/buildUtils.mts:77](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/buildUtils.mts#L77)
 
 Format and print to the command line the provided build metadata.
 

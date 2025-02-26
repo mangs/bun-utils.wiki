@@ -4,7 +4,7 @@
 
 ### Router
 
-Defined in: [src/routerUtils.mts:55](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L55)
+Defined in: [src/routerUtils.mts:51](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L51)
 
 Simple router that handles both eager- and lazy-loaded route handlers to keep your bundle sizes
 small. Both default and named module exports are supported with a concise syntax. Appends
@@ -33,7 +33,7 @@ router
 
 > **new Router**(`usesServerTiming`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:70](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L70)
+Defined in: [src/routerUtils.mts:66](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L66)
 
 Constructor that creates an empty array for route definitions.
 
@@ -53,7 +53,7 @@ Constructor that creates an empty array for route definitions.
 
 > **all**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:114](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L114)
+Defined in: [src/routerUtils.mts:110](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L110)
 
 Register a route handler that matches all HTTP request methods.
 
@@ -80,7 +80,7 @@ router.all('/**', () => new Response('', { headers: { allow: 'GET' }, status: 40
 
 > **delete**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:128](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L128)
+Defined in: [src/routerUtils.mts:124](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L124)
 
 Register a route handler that matches the `DELETE` HTTP request method.
 
@@ -107,7 +107,7 @@ router.delete('/item', { deleteItemRoute: () => import('./routes/deleteItemRoute
 
 > **get**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:142](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L142)
+Defined in: [src/routerUtils.mts:138](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L138)
 
 Register a route handler that matches the `GET` HTTP request method.
 
@@ -134,7 +134,7 @@ router.get('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 > **getOrHead**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:156](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L156)
+Defined in: [src/routerUtils.mts:152](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L152)
 
 Register a route handler that matches the `GET` or `HEAD` HTTP request methods.
 
@@ -161,7 +161,7 @@ router.getOrHead('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 > **handleRequest**(`request`): `Promise`\<`Response`\>
 
-Defined in: [src/routerUtils.mts:165](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L165)
+Defined in: [src/routerUtils.mts:161](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L161)
 
 Handles the incoming request after all route definitions have been made.
 
@@ -181,7 +181,7 @@ A `Response` object to build the response sent to the requester.
 
 > **head**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:215](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L215)
+Defined in: [src/routerUtils.mts:211](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L211)
 
 Register a route handler that matches the `HEAD` HTTP request method.
 
@@ -208,7 +208,7 @@ router.head('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 > **options**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:229](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L229)
+Defined in: [src/routerUtils.mts:225](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L225)
 
 Register a route handler that matches the `OPTIONS` HTTP request method.
 
@@ -235,7 +235,7 @@ router.options('/item', { deleteItemRoute: () => import('./routes/deleteItemRout
 
 > **patch**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:243](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L243)
+Defined in: [src/routerUtils.mts:239](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L239)
 
 Register a route handler that matches the `PATCH` HTTP request method.
 
@@ -262,7 +262,7 @@ router.patch('/item', { patchItemRoute: () => import('./routes/patchItemRoute.mt
 
 > **post**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:257](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L257)
+Defined in: [src/routerUtils.mts:253](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L253)
 
 Register a route handler that matches the `POST` HTTP request method.
 
@@ -289,7 +289,7 @@ router.post('/item', { postItemRoute: () => import('./routes/postItemRoute.mts')
 
 > **put**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
 
-Defined in: [src/routerUtils.mts:271](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L271)
+Defined in: [src/routerUtils.mts:267](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L267)
 
 Register a route handler that matches the `PUT` HTTP request method.
 
@@ -318,7 +318,7 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 > **HttpRequestMethod**: *typeof* [`httpRequestMethods`](../wiki/routerUtils#httprequestmethods)\[`number`\]
 
-Defined in: [src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L12)
+Defined in: [src/routerUtils.mts:8](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L8)
 
 ***
 
@@ -326,7 +326,7 @@ Defined in: [src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/4ba
 
 > **RouteEntry**: `Parameters`\<`InstanceType`\<*typeof* [`Router`](../wiki/routerUtils#router)\>\[`"get"`\]\>
 
-Defined in: [src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L16)
+Defined in: [src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L12)
 
 ***
 
@@ -334,7 +334,7 @@ Defined in: [src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/4ba
 
 > **RouteHandler**: [`RouteHandlerFunction`](../wiki/routerUtils#routehandlerfunction) \| [`RouteHandlerLazyLoaded`](../wiki/routerUtils#routehandlerlazyloaded)
 
-Defined in: [src/routerUtils.mts:15](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L15)
+Defined in: [src/routerUtils.mts:11](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L11)
 
 ***
 
@@ -342,7 +342,7 @@ Defined in: [src/routerUtils.mts:15](https://github.com/mangs/bun-utils/blob/4ba
 
 > **RouteHandlerFunction**: (`request`) => `Promise`\<`Response`\> \| `Response`
 
-Defined in: [src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L13)
+Defined in: [src/routerUtils.mts:9](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L9)
 
 #### Parameters
 
@@ -360,7 +360,7 @@ Defined in: [src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/4ba
 
 > **RouteHandlerLazyLoaded**: `Record`\<`string`, () => `Promise`\<`Record`\<`string`, [`RouteHandlerFunction`](../wiki/routerUtils#routehandlerfunction)\>\>\>
 
-Defined in: [src/routerUtils.mts:14](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L14)
+Defined in: [src/routerUtils.mts:10](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L10)
 
 ***
 
@@ -368,7 +368,7 @@ Defined in: [src/routerUtils.mts:14](https://github.com/mangs/bun-utils/blob/4ba
 
 > **Routes**: \[[`HttpRequestMethod`](../wiki/routerUtils#httprequestmethod), [`RouteEntry`](../wiki/routerUtils#routeentry)\][]
 
-Defined in: [src/routerUtils.mts:17](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L17)
+Defined in: [src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L13)
 
 ## Variables
 
@@ -376,4 +376,4 @@ Defined in: [src/routerUtils.mts:17](https://github.com/mangs/bun-utils/blob/4ba
 
 > `const` **httpRequestMethods**: readonly \[`"ALL"`, `"DELETE"`, `"GET"`, `"HEAD"`, `"OPTIONS"`, `"PATCH"`, `"POST"`, `"PUT"`\]
 
-Defined in: [src/routerUtils.mts:20](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/routerUtils.mts#L20)
+Defined in: [src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L16)

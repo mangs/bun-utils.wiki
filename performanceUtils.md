@@ -6,7 +6,7 @@
 
 > **measureCpuUsage**\<`TRunner`\>(`runner`, `usesOneThread`, `startTime`): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`\]\>
 
-Defined in: [src/performanceUtils.mts:23](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/performanceUtils.mts#L23)
+Defined in: [src/performanceUtils.mts:19](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/performanceUtils.mts#L19)
 
 Measure the CPU usage in percent of the provided runner function.
 
@@ -42,7 +42,7 @@ const [computationResult, cpuUsagePercent] = await measureCpuUsage(() => expensi
 
 > **measurePerformanceMetrics**\<`TRunner`\>(`metricName`, `request`, `runner`, `metricDescription`?, `usesOneThread`?): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`, `number`\]\>
 
-Defined in: [src/performanceUtils.mts:51](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/performanceUtils.mts#L51)
+Defined in: [src/performanceUtils.mts:47](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/performanceUtils.mts#L47)
 
 Measure performance metrics of the provided runner function. Specifically, `Server-Timing`
 duration and CPU usage percent is computed.
