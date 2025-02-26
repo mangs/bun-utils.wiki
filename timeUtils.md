@@ -4,31 +4,37 @@
 
 ### FormatOptions
 
+Defined in: [src/timeUtils.mts:15](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L15)
+
 #### Properties
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `localeOverride?` | `string` | Override of the locale used to format and localize the time value. | [src/timeUtils.mts:19](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L19) |
-| `unitsMinimum?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Smallest time unit that can be displayed. | [src/timeUtils.mts:23](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L23) |
-| `unitsOverride?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Override of time units to display; supersedes `unitsMinimum`. | [src/timeUtils.mts:27](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L27) |
+| <a id="localeoverride"></a> `localeOverride?` | `string` | Override of the locale used to format and localize the time value. | [src/timeUtils.mts:19](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L19) |
+| <a id="unitsminimum"></a> `unitsMinimum?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Smallest time unit that can be displayed. | [src/timeUtils.mts:23](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L23) |
+| <a id="unitsoverride"></a> `unitsOverride?` | `"ns"` \| `"μs"` \| `"ms"` \| `"s"` | Override of time units to display; supersedes `unitsMinimum`. | [src/timeUtils.mts:27](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L27) |
 
 ***
 
 ### ServerTimingMetricParsed
 
+Defined in: [src/timeUtils.mts:29](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L29)
+
 #### Properties
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| `description?` | `string` | [src/timeUtils.mts:30](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L30) |
-| `duration?` | `string` | [src/timeUtils.mts:31](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L31) |
-| `name` | `string` | [src/timeUtils.mts:32](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L32) |
+| <a id="description"></a> `description?` | `string` | [src/timeUtils.mts:30](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L30) |
+| <a id="duration"></a> `duration?` | `string` | [src/timeUtils.mts:31](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L31) |
+| <a id="name"></a> `name` | `string` | [src/timeUtils.mts:32](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L32) |
 
 ## Functions
 
 ### buildServerTimingHeader()
 
-> **buildServerTimingHeader**(`name`, `startTime`?, `description`?): readonly [readonly [`"Server-Timing"`, `string`], `number`]
+> **buildServerTimingHeader**(`name`, `startTime`?, `description`?): readonly \[readonly \[`"Server-Timing"`, `string`\], `number`\]
+
+Defined in: [src/timeUtils.mts:51](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L51)
 
 Build a `Server-Timing` header to measure a performance metric using the provided values.
 
@@ -42,7 +48,7 @@ Build a `Server-Timing` header to measure a performance metric using the provide
 
 #### Returns
 
-readonly [readonly [`"Server-Timing"`, `string`], `number`]
+readonly \[readonly \[`"Server-Timing"`, `string`\], `number`\]
 
 A tuple containing a tuple representing the header value and the execution duration.
 
@@ -56,15 +62,13 @@ const startTime = performance.now();
 request.headers.append(...buildServerTimingHeader('metric', startTime, 'It measures everything')[0]);
 ```
 
-#### Defined in
-
-[src/timeUtils.mts:51](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L51)
-
 ***
 
 ### getElapsedTimeFormatted()
 
 > **getElapsedTimeFormatted**(`startTime`, `formatOptions`?): `string`
+
+Defined in: [src/timeUtils.mts:66](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L66)
 
 Get a formatted string representing the time between the provided start time parameter and the
 time the function is called. An optional options object can be provided to customize formatting.
@@ -82,15 +86,13 @@ time the function is called. An optional options object can be provided to custo
 
 Localized string showing elapsed time with units.
 
-#### Defined in
-
-[src/timeUtils.mts:66](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L66)
-
 ***
 
 ### measureElapsedTime()
 
-> **measureElapsedTime**\<`TRunner`\>(`runner`): `Promise`\<readonly [`Awaited`\<`TRunner`\>, `string`]\>
+> **measureElapsedTime**\<`TRunner`\>(`runner`): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `string`\]\>
+
+Defined in: [src/timeUtils.mts:106](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L106)
 
 Measure the execution time of the passed-in function.
 
@@ -108,19 +110,17 @@ Measure the execution time of the passed-in function.
 
 #### Returns
 
-`Promise`\<readonly [`Awaited`\<`TRunner`\>, `string`]\>
+`Promise`\<readonly \[`Awaited`\<`TRunner`\>, `string`\]\>
 
 A tuple containing the return value of the passed-in function and the elapsed execution time.
-
-#### Defined in
-
-[src/timeUtils.mts:106](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L106)
 
 ***
 
 ### measureServerTiming()
 
-> **measureServerTiming**\<`TRunner`, `TMetricName`\>(`metricName`, `request`, `runner`, `metricDescription`?): `Promise`\<readonly [`Awaited`\<`TRunner`\>, `number`]\>
+> **measureServerTiming**\<`TRunner`, `TMetricName`\>(`metricName`, `request`, `runner`, `metricDescription`?): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`\]\>
+
+Defined in: [src/timeUtils.mts:131](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L131)
 
 Measure the execution time of the passed-in function, then append to the request object a
 `Server-Timing` header containing the specified metric name, the measured duration, and
@@ -144,7 +144,7 @@ optionally the metric description.
 
 #### Returns
 
-`Promise`\<readonly [`Awaited`\<`TRunner`\>, `number`]\>
+`Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`\]\>
 
 A tuple containing the return value of the passed-in function and the execution duration.
 
@@ -158,15 +158,13 @@ const [cmsContent, cmsLoadDuration] = await measureServerTiming('cmsLoad', reque
 );
 ```
 
-#### Defined in
-
-[src/timeUtils.mts:131](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L131)
-
 ***
 
 ### parseServerTimingMetrics()
 
 > **parseServerTimingMetrics**(`serverTimingHeader`): [`ServerTimingMetricParsed`](../wiki/timeUtils#servertimingmetricparsed)[]
+
+Defined in: [src/timeUtils.mts:156](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L156)
 
 Parse `Server-Timing` header metrics into a simple array of objects wherein each contains up to
 3 fields: `name`, `description`, and `duration`.
@@ -191,15 +189,13 @@ const metrics = parseServerTimingMetrics(headerValue)
 console.log(metrics); // Logs: [{ name: "metricName", description: undefined, duration: 1.23 }]
 ```
 
-#### Defined in
-
-[src/timeUtils.mts:156](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L156)
-
 ***
 
 ### sleep()
 
 > **sleep**(`duration`): `Promise`\<`unknown`\>
+
+Defined in: [src/timeUtils.mts:172](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/timeUtils.mts#L172)
 
 Asynchronous sleep function using promises.
 
@@ -214,7 +210,3 @@ Asynchronous sleep function using promises.
 `Promise`\<`unknown`\>
 
 `Promise` that resolves when the specified duration expires.
-
-#### Defined in
-
-[src/timeUtils.mts:172](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/timeUtils.mts#L172)

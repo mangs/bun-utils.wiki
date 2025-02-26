@@ -4,12 +4,14 @@
 
 ### TemporaryFileOptions
 
+Defined in: [src/filesystemUtils.mts:14](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L14)
+
 #### Properties
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `path?` | `string` | Path where the temporary file should be created. | [src/filesystemUtils.mts:18](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L18) |
-| `writerOptions?` | `object` | Options object defined by the first parameter accepted by `BunFile.writer()`. | [src/filesystemUtils.mts:22](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L22) |
+| <a id="path"></a> `path?` | `string` | Path where the temporary file should be created. | [src/filesystemUtils.mts:18](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L18) |
+| <a id="writeroptions"></a> `writerOptions?` | `object` | Options object defined by the first parameter accepted by `BunFile.writer()`. | [src/filesystemUtils.mts:22](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L22) |
 | `writerOptions.highWaterMark?` | `number` | - | node\_modules/bun-types/bun.d.ts:1200 |
 
 ## Functions
@@ -17,6 +19,8 @@
 ### findMissingPaths()
 
 > **findMissingPaths**(`paths`): `Promise`\<`string`[]\>
+
+Defined in: [src/filesystemUtils.mts:34](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L34)
 
 Compile a list of all inaccessible file paths, then return it. If all paths are valid, the list
 will be empty.
@@ -33,15 +37,13 @@ will be empty.
 
 The list of inaccessible paths, if any.
 
-#### Defined in
-
-[src/filesystemUtils.mts:34](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L34)
-
 ***
 
 ### getHumanReadableFilesize()
 
 > **getHumanReadableFilesize**(`filesize`, `localeOverride`?): `string`
+
+Defined in: [src/filesystemUtils.mts:76](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L76)
 
 Get a human readable filesize given its numeric value and an optional locale.
 
@@ -58,15 +60,13 @@ Get a human readable filesize given its numeric value and an optional locale.
 
 A localized string representing a file size.
 
-#### Defined in
-
-[src/filesystemUtils.mts:76](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L76)
-
 ***
 
 ### getPathsRecursive()
 
 > **getPathsRecursive**(`rootDirectory`, `ignore`): `Promise`\<`string`[]\>
+
+Defined in: [src/filesystemUtils.mts:52](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L52)
 
 Recursively build a list of paths starting at a target directory. Ignore any paths that match
 values in the included ignore list.
@@ -84,15 +84,13 @@ values in the included ignore list.
 
 A list of paths.
 
-#### Defined in
-
-[src/filesystemUtils.mts:52](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L52)
-
 ***
 
 ### isDirectoryAccessible()
 
 > **isDirectoryAccessible**(`path`): `Promise`\<`boolean`\>
+
+Defined in: [src/filesystemUtils.mts:97](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L97)
 
 Determine if the provided path can be successfully accessed.
 
@@ -108,15 +106,13 @@ Determine if the provided path can be successfully accessed.
 
 Boolean indicating whether or not the path is accessible.
 
-#### Defined in
-
-[src/filesystemUtils.mts:97](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L97)
-
 ***
 
 ### usingNewTemporaryFile()
 
 > **usingNewTemporaryFile**(`options`?): `object`
+
+Defined in: [src/filesystemUtils.mts:136](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L136)
 
 Create a new temporary file with an
 [`await using` variable declaration](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-2.html#using-declarations-and-explicit-resource-management)
@@ -146,8 +142,8 @@ Temporary file instance object.
 
 | Name | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `[asyncDispose]()` | `Promise`\<`void`\> | Asynchronous automatic disposal function. | [src/filesystemUtils.mts:156](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L156) |
-| `append()` | `Promise`\<`void`\> | Append string contents to the target temporary file. | [src/filesystemUtils.mts:146](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L146) |
+| `[asyncDispose]()` | `Promise`\<`void`\> | Asynchronous automatic disposal function. | [src/filesystemUtils.mts:156](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L156) |
+| `append()` | `Promise`\<`void`\> | Append string contents to the target temporary file. | [src/filesystemUtils.mts:146](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/filesystemUtils.mts#L146) |
 
 #### See
 
@@ -165,7 +161,3 @@ await file.append('holy data, batman\n');
 
 // file auto-deletes at the end of its execution scope
 ```
-
-#### Defined in
-
-[src/filesystemUtils.mts:136](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/filesystemUtils.mts#L136)

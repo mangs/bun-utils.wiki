@@ -6,6 +6,8 @@
 
 > **cyan**(`text`): `string`
 
+Defined in: [src/consoleUtils.mts:17](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L17)
+
 Format the text so it appears cyan.
 
 #### Parameters
@@ -20,15 +22,13 @@ Format the text so it appears cyan.
 
 Text formatted so it appears cyan.
 
-#### Defined in
-
-[src/consoleUtils.mts:17](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L17)
-
 ***
 
 ### dim()
 
 > **dim**(`text`): `string`
+
+Defined in: [src/consoleUtils.mts:26](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L26)
 
 Format the text so it appears dim.
 
@@ -44,15 +44,13 @@ Format the text so it appears dim.
 
 Text formatted so it appears dim.
 
-#### Defined in
-
-[src/consoleUtils.mts:26](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L26)
-
 ***
 
 ### getPerformanceLabel()
 
 > **getPerformanceLabel**(...`parameters`): `string`
+
+Defined in: [src/consoleUtils.mts:73](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L73)
 
 Get a text label showing the elapsed time between the provided start time parameter and the time
 the function is called. Optionally a minimum time unit can be chosen (set to `ms` by default) or
@@ -62,7 +60,7 @@ a specific time unit can be enforced. Also, formatting locale can be overridden.
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
-| ...`parameters` | [`number`, [`FormatOptions`](../wiki/timeUtils#formatoptions)] | The same parameters as [getElapsedTimeFormatted](../wiki/timeUtils#getelapsedtimeformatted). |
+| ...`parameters` | \[`number`, [`FormatOptions`](../wiki/timeUtils#formatoptions)\] | The same parameters as [getElapsedTimeFormatted](../wiki/timeUtils#getelapsedtimeformatted). |
 
 #### Returns
 
@@ -70,15 +68,13 @@ a specific time unit can be enforced. Also, formatting locale can be overridden.
 
 Localized text label showing elapsed time with units.
 
-#### Defined in
-
-[src/consoleUtils.mts:73](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L73)
-
 ***
 
 ### green()
 
 > **green**(`text`): `string`
+
+Defined in: [src/consoleUtils.mts:35](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L35)
 
 Format the text so it appears green.
 
@@ -94,15 +90,13 @@ Format the text so it appears green.
 
 Text formatted so it appears green.
 
-#### Defined in
-
-[src/consoleUtils.mts:35](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L35)
-
 ***
 
 ### printError()
 
 > **printError**(`message`): `void`
+
+Defined in: [src/consoleUtils.mts:82](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L82)
 
 Print an error message to the console in red.
 
@@ -116,15 +110,13 @@ Print an error message to the console in red.
 
 `void`
 
-#### Defined in
-
-[src/consoleUtils.mts:82](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L82)
-
 ***
 
 ### printInfo()
 
 > **printInfo**(`message`): `void`
+
+Defined in: [src/consoleUtils.mts:90](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L90)
 
 Print an informational message to the console in cyan.
 
@@ -138,15 +130,13 @@ Print an informational message to the console in cyan.
 
 `void`
 
-#### Defined in
-
-[src/consoleUtils.mts:90](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L90)
-
 ***
 
 ### printSuccess()
 
 > **printSuccess**(`message`): `void`
+
+Defined in: [src/consoleUtils.mts:98](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L98)
 
 Print a success message to the console in green.
 
@@ -160,15 +150,13 @@ Print a success message to the console in green.
 
 `void`
 
-#### Defined in
-
-[src/consoleUtils.mts:98](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L98)
-
 ***
 
 ### printWarning()
 
 > **printWarning**(`message`): `void`
+
+Defined in: [src/consoleUtils.mts:106](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L106)
 
 Print a warning message to the console in yellow.
 
@@ -182,15 +170,13 @@ Print a warning message to the console in yellow.
 
 `void`
 
-#### Defined in
-
-[src/consoleUtils.mts:106](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L106)
-
 ***
 
 ### red()
 
 > **red**(`text`): `string`
+
+Defined in: [src/consoleUtils.mts:44](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L44)
 
 Format the text so it appears red.
 
@@ -206,15 +192,13 @@ Format the text so it appears red.
 
 Text formatted so it appears red.
 
-#### Defined in
-
-[src/consoleUtils.mts:44](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L44)
-
 ***
 
 ### white()
 
 > **white**(`text`): `string`
+
+Defined in: [src/consoleUtils.mts:53](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L53)
 
 Format the text so it appears white.
 
@@ -230,15 +214,13 @@ Format the text so it appears white.
 
 Text formatted so it appears white.
 
-#### Defined in
-
-[src/consoleUtils.mts:53](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L53)
-
 ***
 
 ### yellow()
 
 > **yellow**(`text`): `string`
+
+Defined in: [src/consoleUtils.mts:62](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/consoleUtils.mts#L62)
 
 Format the text so it appears yellow.
 
@@ -253,7 +235,3 @@ Format the text so it appears yellow.
 `string`
 
 Text formatted so it appears yellow.
-
-#### Defined in
-
-[src/consoleUtils.mts:62](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/consoleUtils.mts#L62)

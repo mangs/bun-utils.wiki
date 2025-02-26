@@ -4,7 +4,9 @@
 
 ### measureCpuUsage()
 
-> **measureCpuUsage**\<`TRunner`\>(`runner`, `usesOneThread`, `startTime`): `Promise`\<readonly [`Awaited`\<`TRunner`\>, `number`]\>
+> **measureCpuUsage**\<`TRunner`\>(`runner`, `usesOneThread`, `startTime`): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`\]\>
+
+Defined in: [src/performanceUtils.mts:23](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/performanceUtils.mts#L23)
 
 Measure the CPU usage in percent of the provided runner function.
 
@@ -24,7 +26,7 @@ Measure the CPU usage in percent of the provided runner function.
 
 #### Returns
 
-`Promise`\<readonly [`Awaited`\<`TRunner`\>, `number`]\>
+`Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`\]\>
 
 A tuple containing the return value of the passed-in function and the CPU usage in percent.
 
@@ -34,15 +36,13 @@ A tuple containing the return value of the passed-in function and the CPU usage 
 const [computationResult, cpuUsagePercent] = await measureCpuUsage(() => expensiveComputation());
 ```
 
-#### Defined in
-
-[src/performanceUtils.mts:23](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/performanceUtils.mts#L23)
-
 ***
 
 ### measurePerformanceMetrics()
 
-> **measurePerformanceMetrics**\<`TRunner`\>(`metricName`, `request`, `runner`, `metricDescription`?, `usesOneThread`?): `Promise`\<readonly [`Awaited`\<`TRunner`\>, `number`, `number`]\>
+> **measurePerformanceMetrics**\<`TRunner`\>(`metricName`, `request`, `runner`, `metricDescription`?, `usesOneThread`?): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`, `number`\]\>
+
+Defined in: [src/performanceUtils.mts:51](https://github.com/mangs/bun-utils/blob/4ba727d154f29d5500b370d498e073160823aeea/src/performanceUtils.mts#L51)
 
 Measure performance metrics of the provided runner function. Specifically, `Server-Timing`
 duration and CPU usage percent is computed.
@@ -65,10 +65,6 @@ duration and CPU usage percent is computed.
 
 #### Returns
 
-`Promise`\<readonly [`Awaited`\<`TRunner`\>, `number`, `number`]\>
+`Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`, `number`\]\>
 
 A tuple containing the return value of the passed-in function, the execution duration, and the CPU usage in percent.
-
-#### Defined in
-
-[src/performanceUtils.mts:51](https://github.com/mangs/bun-utils/blob/9e4fe4b5618d1593eb0ba4dfedb91461711b7db4/src/performanceUtils.mts#L51)
