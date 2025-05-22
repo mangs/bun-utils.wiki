@@ -6,7 +6,7 @@
 
 > **measureCpuUsage**\<`TRunner`\>(`runner`, `usesOneThread`, `startTime`): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`\]\>
 
-Defined in: [src/performanceUtils.mts:19](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/performanceUtils.mts#L19)
+Defined in: [src/performanceUtils.mts:19](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/performanceUtils.mts#L19)
 
 Measure the CPU usage in percent of the provided runner function.
 
@@ -40,9 +40,9 @@ const [computationResult, cpuUsagePercent] = await measureCpuUsage(() => expensi
 
 ### measurePerformanceMetrics()
 
-> **measurePerformanceMetrics**\<`TRunner`\>(`metricName`, `request`, `runner`, `metricDescription`?, `usesOneThread`?): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`, `number`\]\>
+> **measurePerformanceMetrics**\<`TRunner`\>(`metricName`, `request`, `runner`, `metricDescription?`, `usesOneThread?`): `Promise`\<readonly \[`Awaited`\<`TRunner`\>, `number`, `number`\]\>
 
-Defined in: [src/performanceUtils.mts:47](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/performanceUtils.mts#L47)
+Defined in: [src/performanceUtils.mts:47](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/performanceUtils.mts#L47)
 
 Measure performance metrics of the provided runner function. Specifically, `Server-Timing`
 duration and CPU usage percent is computed.
@@ -60,8 +60,8 @@ duration and CPU usage percent is computed.
 | `metricName` | `string` | `undefined` | Name of the `Server-Timing` metric being measured. |
 | `request` | `Request` | `undefined` | `Request` object to which the `Server-Timing` header will be appended. |
 | `runner` | () => `TRunner` \| `Promise`\<`TRunner`\> | `undefined` | Function whose execution duration and CPU usage percentage will be computed. |
-| `metricDescription`? | `string` | `undefined` | Optional description of the `Server-Timing` metric being measured. |
-| `usesOneThread`? | `boolean` | `false` | Optional boolean to decide if 1 or all threads should be used to compute the percent value. |
+| `metricDescription?` | `string` | `undefined` | Optional description of the `Server-Timing` metric being measured. |
+| `usesOneThread?` | `boolean` | `false` | Optional boolean to decide if 1 or all threads should be used to compute the percent value. |
 
 #### Returns
 

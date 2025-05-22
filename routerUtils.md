@@ -4,7 +4,7 @@
 
 ### Router
 
-Defined in: [src/routerUtils.mts:51](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L51)
+Defined in: [src/routerUtils.mts:51](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L51)
 
 Simple router that handles both eager- and lazy-loaded route handlers to keep your bundle sizes
 small. Both default and named module exports are supported with a concise syntax. Appends
@@ -29,11 +29,11 @@ router
 
 #### Constructors
 
-##### new Router()
+##### Constructor
 
-> **new Router**(`usesServerTiming`): [`Router`](../wiki/routerUtils#router)
+> **new Router**(`usesServerTiming`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:66](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L66)
+Defined in: [src/routerUtils.mts:66](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L66)
 
 Constructor that creates an empty array for route definitions.
 
@@ -45,15 +45,15 @@ Constructor that creates an empty array for route definitions.
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 #### Methods
 
 ##### all()
 
-> **all**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **all**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:110](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L110)
+Defined in: [src/routerUtils.mts:95](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L95)
 
 Register a route handler that matches all HTTP request methods.
 
@@ -62,11 +62,11 @@ Register a route handler that matches all HTTP request methods.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -78,9 +78,9 @@ router.all('/**', () => new Response('', { headers: { allow: 'GET' }, status: 40
 
 ##### delete()
 
-> **delete**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **delete**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:124](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L124)
+Defined in: [src/routerUtils.mts:109](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L109)
 
 Register a route handler that matches the `DELETE` HTTP request method.
 
@@ -89,11 +89,11 @@ Register a route handler that matches the `DELETE` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -105,9 +105,9 @@ router.delete('/item', { deleteItemRoute: () => import('./routes/deleteItemRoute
 
 ##### get()
 
-> **get**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **get**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:138](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L138)
+Defined in: [src/routerUtils.mts:123](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L123)
 
 Register a route handler that matches the `GET` HTTP request method.
 
@@ -116,11 +116,11 @@ Register a route handler that matches the `GET` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -132,9 +132,9 @@ router.get('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 ##### getOrHead()
 
-> **getOrHead**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **getOrHead**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:152](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L152)
+Defined in: [src/routerUtils.mts:137](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L137)
 
 Register a route handler that matches the `GET` or `HEAD` HTTP request methods.
 
@@ -143,11 +143,11 @@ Register a route handler that matches the `GET` or `HEAD` HTTP request methods.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -161,7 +161,7 @@ router.getOrHead('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 > **handleRequest**(`request`): `Promise`\<`Response`\>
 
-Defined in: [src/routerUtils.mts:161](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L161)
+Defined in: [src/routerUtils.mts:146](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L146)
 
 Handles the incoming request after all route definitions have been made.
 
@@ -179,9 +179,9 @@ A `Response` object to build the response sent to the requester.
 
 ##### head()
 
-> **head**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **head**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:211](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L211)
+Defined in: [src/routerUtils.mts:196](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L196)
 
 Register a route handler that matches the `HEAD` HTTP request method.
 
@@ -190,11 +190,11 @@ Register a route handler that matches the `HEAD` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -206,9 +206,9 @@ router.head('/*', { pageRoute: () => import('./routes/pageRoute.mts') })
 
 ##### options()
 
-> **options**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **options**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:225](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L225)
+Defined in: [src/routerUtils.mts:210](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L210)
 
 Register a route handler that matches the `OPTIONS` HTTP request method.
 
@@ -217,11 +217,11 @@ Register a route handler that matches the `OPTIONS` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -233,9 +233,9 @@ router.options('/item', { deleteItemRoute: () => import('./routes/deleteItemRout
 
 ##### patch()
 
-> **patch**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **patch**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:239](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L239)
+Defined in: [src/routerUtils.mts:224](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L224)
 
 Register a route handler that matches the `PATCH` HTTP request method.
 
@@ -244,11 +244,11 @@ Register a route handler that matches the `PATCH` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -260,9 +260,9 @@ router.patch('/item', { patchItemRoute: () => import('./routes/patchItemRoute.mt
 
 ##### post()
 
-> **post**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **post**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:253](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L253)
+Defined in: [src/routerUtils.mts:238](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L238)
 
 Register a route handler that matches the `POST` HTTP request method.
 
@@ -271,11 +271,11 @@ Register a route handler that matches the `POST` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -287,9 +287,9 @@ router.post('/item', { postItemRoute: () => import('./routes/postItemRoute.mts')
 
 ##### put()
 
-> **put**(`path`, `routeHandler`): [`Router`](../wiki/routerUtils#router)
+> **put**(`path`, `routeHandler`): [`Router`](../wiki/#router)
 
-Defined in: [src/routerUtils.mts:267](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L267)
+Defined in: [src/routerUtils.mts:252](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L252)
 
 Register a route handler that matches the `PUT` HTTP request method.
 
@@ -298,11 +298,11 @@ Register a route handler that matches the `PUT` HTTP request method.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `path` | `string` | A path-like string that will be used to match against the incoming request's path. |
-| `routeHandler` | [`RouteHandler`](../wiki/routerUtils#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
+| `routeHandler` | [`RouteHandler`](../wiki/#routehandler) | The function that will execute if this route handler is matched. Eagerly-loaded route handlers pass functions in directly; lazy-loaded ones pass in an object whose key corresponds to a module's named export or `'default'` for default export. |
 
 ###### Returns
 
-[`Router`](../wiki/routerUtils#router)
+[`Router`](../wiki/#router)
 
 A reference to the instantiated instance (`this`) so route handler definitions can be chained.
 
@@ -316,33 +316,33 @@ router.put('/item', { putItemRoute: () => import('./routes/putItemRoute.mts') })
 
 ### HttpRequestMethod
 
-> **HttpRequestMethod**: *typeof* [`httpRequestMethods`](../wiki/routerUtils#httprequestmethods)\[`number`\]
+> **HttpRequestMethod** = *typeof* [`httpRequestMethods`](../wiki/#httprequestmethods)\[`number`\]
 
-Defined in: [src/routerUtils.mts:8](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L8)
+Defined in: [src/routerUtils.mts:8](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L8)
 
 ***
 
 ### RouteEntry
 
-> **RouteEntry**: `Parameters`\<`InstanceType`\<*typeof* [`Router`](../wiki/routerUtils#router)\>\[`"get"`\]\>
+> **RouteEntry** = `Parameters`\<`InstanceType`\<*typeof* [`Router`](../wiki/#router)\>\[`"get"`\]\>
 
-Defined in: [src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L12)
+Defined in: [src/routerUtils.mts:12](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L12)
 
 ***
 
 ### RouteHandler
 
-> **RouteHandler**: [`RouteHandlerFunction`](../wiki/routerUtils#routehandlerfunction) \| [`RouteHandlerLazyLoaded`](../wiki/routerUtils#routehandlerlazyloaded)
+> **RouteHandler** = [`RouteHandlerFunction`](../wiki/#routehandlerfunction) \| [`RouteHandlerLazyLoaded`](../wiki/#routehandlerlazyloaded)
 
-Defined in: [src/routerUtils.mts:11](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L11)
+Defined in: [src/routerUtils.mts:11](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L11)
 
 ***
 
 ### RouteHandlerFunction()
 
-> **RouteHandlerFunction**: (`request`) => `Promise`\<`Response`\> \| `Response`
+> **RouteHandlerFunction** = (`request`) => `Promise`\<`Response`\> \| `Response`
 
-Defined in: [src/routerUtils.mts:9](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L9)
+Defined in: [src/routerUtils.mts:9](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L9)
 
 #### Parameters
 
@@ -358,17 +358,17 @@ Defined in: [src/routerUtils.mts:9](https://github.com/mangs/bun-utils/blob/647d
 
 ### RouteHandlerLazyLoaded
 
-> **RouteHandlerLazyLoaded**: `Record`\<`string`, () => `Promise`\<`Record`\<`string`, [`RouteHandlerFunction`](../wiki/routerUtils#routehandlerfunction)\>\>\>
+> **RouteHandlerLazyLoaded** = `Record`\<`string`, () => `Promise`\<`Record`\<`string`, [`RouteHandlerFunction`](../wiki/#routehandlerfunction)\>\>\>
 
-Defined in: [src/routerUtils.mts:10](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L10)
+Defined in: [src/routerUtils.mts:10](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L10)
 
 ***
 
 ### Routes
 
-> **Routes**: \[[`HttpRequestMethod`](../wiki/routerUtils#httprequestmethod), [`RouteEntry`](../wiki/routerUtils#routeentry)\][]
+> **Routes** = \[[`HttpRequestMethod`](../wiki/#httprequestmethod), [`RouteEntry`](../wiki/#routeentry)\][]
 
-Defined in: [src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L13)
+Defined in: [src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L13)
 
 ## Variables
 
@@ -376,4 +376,4 @@ Defined in: [src/routerUtils.mts:13](https://github.com/mangs/bun-utils/blob/647
 
 > `const` **httpRequestMethods**: readonly \[`"ALL"`, `"DELETE"`, `"GET"`, `"HEAD"`, `"OPTIONS"`, `"PATCH"`, `"POST"`, `"PUT"`\]
 
-Defined in: [src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/647d36ae898132bf17c45096b0cc143c429e9fec/src/routerUtils.mts#L16)
+Defined in: [src/routerUtils.mts:16](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/routerUtils.mts#L16)

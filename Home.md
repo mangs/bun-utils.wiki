@@ -1,4 +1,4 @@
-# @mangs/bun-utils
+# Documentation
 
 ## Modules
 
