@@ -6,7 +6,7 @@
 
 > **cyan**(`text`): `string`
 
-Defined in: [src/consoleUtils.mts:13](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L13)
+Defined in: [src/consoleUtils.mts:13](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L13)
 
 Format the text so it appears cyan.
 
@@ -28,7 +28,7 @@ Text formatted so it appears cyan.
 
 > **dim**(`text`): `string`
 
-Defined in: [src/consoleUtils.mts:22](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L22)
+Defined in: [src/consoleUtils.mts:22](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L22)
 
 Format the text so it appears dim.
 
@@ -50,7 +50,7 @@ Text formatted so it appears dim.
 
 > **getPerformanceLabel**(...`parameters`): `string`
 
-Defined in: [src/consoleUtils.mts:69](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L69)
+Defined in: [src/consoleUtils.mts:69](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L69)
 
 Get a text label showing the elapsed time between the provided start time parameter and the time
 the function is called. Optionally a minimum time unit can be chosen (set to `ms` by default) or
@@ -74,7 +74,7 @@ Localized text label showing elapsed time with units.
 
 > **green**(`text`): `string`
 
-Defined in: [src/consoleUtils.mts:31](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L31)
+Defined in: [src/consoleUtils.mts:31](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L31)
 
 Format the text so it appears green.
 
@@ -96,7 +96,7 @@ Text formatted so it appears green.
 
 > **printError**(`message`): `void`
 
-Defined in: [src/consoleUtils.mts:78](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L78)
+Defined in: [src/consoleUtils.mts:78](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L78)
 
 Print an error message to the console in red.
 
@@ -116,7 +116,7 @@ Print an error message to the console in red.
 
 > **printInfo**(`message`): `void`
 
-Defined in: [src/consoleUtils.mts:86](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L86)
+Defined in: [src/consoleUtils.mts:86](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L86)
 
 Print an informational message to the console in cyan.
 
@@ -136,7 +136,7 @@ Print an informational message to the console in cyan.
 
 > **printSuccess**(`message`): `void`
 
-Defined in: [src/consoleUtils.mts:94](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L94)
+Defined in: [src/consoleUtils.mts:94](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L94)
 
 Print a success message to the console in green.
 
@@ -156,7 +156,7 @@ Print a success message to the console in green.
 
 > **printWarning**(`message`): `void`
 
-Defined in: [src/consoleUtils.mts:102](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L102)
+Defined in: [src/consoleUtils.mts:102](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L102)
 
 Print a warning message to the console in yellow.
 
@@ -176,7 +176,7 @@ Print a warning message to the console in yellow.
 
 > **red**(`text`): `string`
 
-Defined in: [src/consoleUtils.mts:40](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L40)
+Defined in: [src/consoleUtils.mts:40](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L40)
 
 Format the text so it appears red.
 
@@ -198,7 +198,7 @@ Text formatted so it appears red.
 
 > **white**(`text`): `string`
 
-Defined in: [src/consoleUtils.mts:49](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L49)
+Defined in: [src/consoleUtils.mts:49](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L49)
 
 Format the text so it appears white.
 
@@ -220,7 +220,7 @@ Text formatted so it appears white.
 
 > **yellow**(`text`): `string`
 
-Defined in: [src/consoleUtils.mts:58](https://github.com/mangs/bun-utils/blob/fa3faa11db7a95bcf98000e6b7691ae5103312ce/src/consoleUtils.mts#L58)
+Defined in: [src/consoleUtils.mts:58](https://github.com/mangs/bun-utils/blob/2e8604bbf33f7722cb125c99dbba9d39a46a92f9/src/consoleUtils.mts#L58)
 
 Format the text so it appears yellow.
 
